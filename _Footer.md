@@ -1,0 +1,1 @@
+Dokumentation des am 2. November 2026 geprüften Quellcodes einschließlich unveröffentlichter Funktionen. [Geltungsbereich](Home) · [Releases](https://github.com/TentacleGuy/Website-Manager/releases) · [Änderungsprotokoll](https://github.com/TentacleGuy/Website-Manager/blob/main/CHANGELOG.md)
