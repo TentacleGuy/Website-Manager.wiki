@@ -1,6 +1,6 @@
 # Installation unter Windows
 
-Verwende das Windows-Setup aus den [Releases](https://github.com/TentacleGuy/Website-Manager/releases). Die folgenden Schritte beschreiben den Installer im geprüften Quellcode; ältere Release-Pakete können abweichen.
+Verwende das Windows-Setup aus den [Releases](https://github.com/TentacleGuy/Website-Manager/releases). Die folgenden Schritte beschreiben den Installer der Version 1.2.3.
 
 ## Einrichten
 

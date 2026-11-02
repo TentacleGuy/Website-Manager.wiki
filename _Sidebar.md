@@ -1,4 +1,4 @@
-**Website Manager**
+**Website Manager 1.2.3**
 
 - [Startseite](Home)
 - [Voraussetzungen](Voraussetzungen)
@@ -19,10 +19,14 @@
 
 **Betrieb**
 
-- [Backups und Wiederherstellung](Backups-und-Wiederherstellung)
-- [Dateimanager und Papierkorb](Dateimanager-und-Papierkorb)
+- [Backups](Backups-und-Wiederherstellung)
+- [Gespeicherte Dateien](Gespeicherte-Dateien)
 - [Speicherorte und Umzug](Speicherorte-und-Umzug)
-- [Aufgaben und Aktivitäten](Aufgaben-und-Aktivitaeten)
+- [Aktivitäten](Aktivitaeten)
 - [System und Fehlerbehebung](System-und-Fehlerbehebung)
 - [Manager-Updates](Manager-Updates)
 - [Entwicklung](Entwicklung)
+
+**Ausblick**
+
+- [Roadmap](Roadmap)

@@ -1,1 +1,1 @@
-Dokumentation des am 2. November 2026 geprüften Quellcodes einschließlich unveröffentlichter Funktionen. [Geltungsbereich](Home) · [Releases](https://github.com/TentacleGuy/Website-Manager/releases) · [Änderungsprotokoll](https://github.com/TentacleGuy/Website-Manager/blob/main/CHANGELOG.md)
+Dokumentation für die veröffentlichte Version **1.2.3** · [Release](https://github.com/TentacleGuy/Website-Manager/releases/tag/v1.2.3) · [Startseite](Home) · [Roadmap](Roadmap)

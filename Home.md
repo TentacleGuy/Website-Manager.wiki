@@ -2,9 +2,11 @@
 
 Der Website Manager verwaltet lokale Joomla- und WordPress-Websites: Projekte erstellen, Akeeba-Backups importieren, Erweiterungen installieren und Websites mit passenden PHP- und Datenbankversionen betreiben.
 
-## Dokumentationsstand
+## Aktuelle Version
 
-Diese Dokumentation beschreibt den am **2. November 2026 geprüften Quellcode**. `app/release.json` enthält die Version **1.2.3**; zugleich enthält der Arbeitsstand Funktionen aus **Unveröffentlicht**. Dazu zählen insbesondere Papierkorb und Wiederherstellung, Dateimanager, Zeitpläne, Projektbenutzer und Diensteverwaltung. Diese Funktionen sind hier beschrieben, aber damit nicht als Bestandteil eines veröffentlichten Installationspakets zugesagt. Maßgeblich für Veröffentlichungen ist das [Änderungsprotokoll](https://github.com/TentacleGuy/Website-Manager/blob/main/CHANGELOG.md).
+Diese Anleitungen gelten für die veröffentlichte Version **1.2.3**. Grundlage ist der zugehörige [Release-Tag v1.2.3](https://github.com/TentacleGuy/Website-Manager/tree/v1.2.3). Das Wiki wird mit einer neuen Veröffentlichung auf deren Stand gebracht.
+
+Geplante Weiterentwicklungen stehen ausschließlich in der [Roadmap](Roadmap). Sie sind kein Bestandteil der hier beschriebenen Version.
 
 ## Erste Schritte
 
@@ -12,7 +14,7 @@ Diese Dokumentation beschreibt den am **2. November 2026 geprüften Quellcode**.
 2. Die Anleitung für [Windows](Installation-Windows), [macOS](Installation-macOS) oder [Linux](Installation-Linux) verwenden.
 3. [Ein Projekt erstellen](Projekte) oder [ein Akeeba-Backup importieren](Akeeba-Import).
 
-Die Installationspakete stehen unter [GitHub Releases](https://github.com/TentacleGuy/Website-Manager/releases). Das Dashboard öffnet sich unter **http://localhost:8090/** auf dem Installationsrechner.
+Die Installationspakete stehen im [Release v1.2.3](https://github.com/TentacleGuy/Website-Manager/releases/tag/v1.2.3). Das Dashboard öffnet sich unter **http://localhost:8090/** auf dem Installationsrechner.
 
 ## Anleitungen
 
@@ -21,15 +23,15 @@ Die Installationspakete stehen unter [GitHub Releases](https://github.com/Tentac
 | Projekt erstellen, öffnen oder löschen | [Projekte](Projekte) |
 | Vorhandene Website aus Akeeba übernehmen | [Akeeba-Import](Akeeba-Import) |
 | PHP und Datenbank auswählen | [Laufzeiten und Datenbanken](Laufzeiten-und-Datenbanken) |
-| Plugins, Themes und Joomla-Erweiterungen verwalten | [Erweiterungen und Lizenzen](Erweiterungen-und-Lizenzen) |
-| CMS-Benutzer und Backend-Login verwalten | [Benutzer und Zugangsdaten](Benutzer-und-Zugangsdaten) |
-| Website sichern oder als neues Projekt wiederherstellen | [Backups und Wiederherstellung](Backups-und-Wiederherstellung) |
-| Pakete aufräumen oder aus dem Papierkorb zurückholen | [Dateimanager und Papierkorb](Dateimanager-und-Papierkorb) |
+| Erweiterungen installieren und aktualisieren | [Erweiterungen und Lizenzen](Erweiterungen-und-Lizenzen) |
+| CMS-Benutzer und gespeicherte Zugänge verwalten | [Benutzer und Zugangsdaten](Benutzer-und-Zugangsdaten) |
+| Website sichern | [Backups](Backups-und-Wiederherstellung) |
+| Gespeicherte Archive herunterladen oder entfernen | [Gespeicherte Dateien](Gespeicherte-Dateien) |
 | Dateien auf einen anderen Datenträger verschieben | [Speicherorte und Umzug](Speicherorte-und-Umzug) |
-| Prüfungen und Sicherungen planen | [Aufgaben und Aktivitäten](Aufgaben-und-Aktivitaeten) |
-| Dienste, lokale Domains und Ordnerzugriff prüfen | [System und Fehlerbehebung](System-und-Fehlerbehebung) |
+| Ergebnisse und Fehlermeldungen nachlesen | [Aktivitäten](Aktivitaeten) |
+| Infrastruktur, lokale Domains und Ordnerzugriff prüfen | [System und Fehlerbehebung](System-und-Fehlerbehebung) |
 | Den Manager aktualisieren | [Manager-Updates](Manager-Updates) |
-| Aus Quellcode starten, testen oder veröffentlichen | [Entwicklung](Entwicklung) |
+| Den veröffentlichten Quellcode ausführen und prüfen | [Entwicklung](Entwicklung) |
 
 ## Daten und Zugriff
 
