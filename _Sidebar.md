@@ -1,4 +1,4 @@
-**Website Manager 2.0.0**
+**Website Manager 2.0.1**
 
 - [Startseite](Home)
 - [Voraussetzungen](Voraussetzungen)
@@ -18,6 +18,8 @@
 - [Benutzer und Zugangsdaten](Benutzer-und-Zugangsdaten)
 
 **Betrieb**
+
+- [Startvideo](Startvideo)
 
 - [Backups und Wiederherstellung](Backups-und-Wiederherstellung)
 - [Dateimanager und Papierkorb](Dateimanager-und-Papierkorb)

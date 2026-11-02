@@ -4,7 +4,7 @@ Der Website Manager verwaltet lokale Joomla- und WordPress-Websites: Projekte er
 
 ## Aktuelle Version
 
-Diese Anleitungen gelten für die veröffentlichte Version **2.0.0**. Grundlage ist der [Release-Tag v2.0.0](https://github.com/TentacleGuy/Website-Manager/tree/v2.0.0). Das Wiki wird mit einer neuen Veröffentlichung auf deren Stand gebracht. Geplante Weiterentwicklungen stehen separat in der [Roadmap](Roadmap).
+Diese Anleitungen gelten für die veröffentlichte Version **2.0.1**. Grundlage ist der [Release-Tag v2.0.1](https://github.com/TentacleGuy/Website-Manager/tree/v2.0.1). Das Wiki wird mit einer neuen Veröffentlichung auf deren Stand gebracht. Geplante Weiterentwicklungen stehen separat in der [Roadmap](Roadmap).
 
 ## Erste Schritte
 
@@ -12,7 +12,7 @@ Diese Anleitungen gelten für die veröffentlichte Version **2.0.0**. Grundlage 
 2. Die Anleitung für [Windows](Installation-Windows), [macOS](Installation-macOS) oder [Linux](Installation-Linux) verwenden.
 3. [Ein Projekt erstellen](Projekte) oder [ein Akeeba-Backup importieren](Akeeba-Import).
 
-Die Installationspakete stehen im [Release v2.0.0](https://github.com/TentacleGuy/Website-Manager/releases/tag/v2.0.0). Das Dashboard öffnet sich unter **http://localhost:8090/** auf dem Installationsrechner.
+Die Installationspakete stehen im [Release v2.0.1](https://github.com/TentacleGuy/Website-Manager/releases/tag/v2.0.1). Das Dashboard öffnet sich unter **http://localhost:8090/** auf dem Installationsrechner.
 
 ## Anleitungen
 
@@ -28,6 +28,7 @@ Die Installationspakete stehen im [Release v2.0.0](https://github.com/TentacleGu
 | Dateien auf einen anderen Datenträger verschieben | [Speicherorte und Umzug](Speicherorte-und-Umzug) |
 | Prüfungen und Sicherungen planen | [Aufgaben und Aktivitäten](Aufgaben-und-Aktivitaeten) |
 | Dienste, lokale Domains und Ordnerzugriff prüfen | [System und Fehlerbehebung](System-und-Fehlerbehebung) |
+| Startvideo ein- oder ausschalten | [Startvideo](Startvideo) |
 | Den Manager aktualisieren | [Manager-Updates](Manager-Updates) |
 | Aus Quellcode starten, testen oder veröffentlichen | [Entwicklung](Entwicklung) |
 
