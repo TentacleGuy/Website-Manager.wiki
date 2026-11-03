@@ -4,7 +4,7 @@ Der Website Manager verwaltet lokale Joomla- und WordPress-Websites: Projekte er
 
 ## Aktuelle Version
 
-Diese Anleitungen gelten für die veröffentlichte Version **2.0.2**. Grundlage ist der [Release-Tag v2.0.2](https://github.com/TentacleGuy/Website-Manager/tree/v2.0.2). Das Wiki wird mit einer neuen Veröffentlichung auf deren Stand gebracht. Geplante Weiterentwicklungen stehen separat in der [Roadmap](Roadmap).
+Diese Anleitungen gelten für die veröffentlichte Version **2.0.3**. Grundlage ist der [Release-Tag v2.0.3](https://github.com/TentacleGuy/Website-Manager/tree/v2.0.3). Das Wiki wird mit einer neuen Veröffentlichung auf deren Stand gebracht. Geplante Weiterentwicklungen stehen separat in der [Roadmap](Roadmap).
 
 ## Erste Schritte
 
@@ -12,7 +12,7 @@ Diese Anleitungen gelten für die veröffentlichte Version **2.0.2**. Grundlage 
 2. Die Anleitung für [Windows](Installation-Windows), [macOS](Installation-macOS) oder [Linux](Installation-Linux) verwenden.
 3. [Ein Projekt erstellen](Projekte) oder [ein Akeeba-Backup importieren](Akeeba-Import).
 
-Die Installationspakete stehen im [Release v2.0.2](https://github.com/TentacleGuy/Website-Manager/releases/tag/v2.0.2). Das Dashboard öffnet sich unter **http://localhost:8090/** auf dem Installationsrechner.
+Die Installationspakete stehen im [Release v2.0.3](https://github.com/TentacleGuy/Website-Manager/releases/tag/v2.0.3). Das Dashboard öffnet sich unter **http://localhost:8090/** auf dem Installationsrechner.
 
 ## Anleitungen
 
