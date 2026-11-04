@@ -1,4 +1,4 @@
-**Website Manager 2.0.3**
+**Website Manager 2.0.4**
 
 - [Startseite](Home)
 - [Voraussetzungen](Voraussetzungen)
@@ -21,7 +21,7 @@
 
 - [Startvideo](Startvideo)
 
-- [Backups und Wiederherstellung](Backups-und-Wiederherstellung)
+- [Importvorlagen und Backups](Backups-und-Wiederherstellung)
 - [Dateimanager und Papierkorb](Dateimanager-und-Papierkorb)
 - [Speicherorte und Umzug](Speicherorte-und-Umzug)
 - [Aufgaben und Aktivitäten](Aufgaben-und-Aktivitaeten)
