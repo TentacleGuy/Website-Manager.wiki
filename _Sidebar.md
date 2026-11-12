@@ -1,4 +1,4 @@
-**Website Manager 2.0.5**
+**Website Manager 2.0.8**
 
 - [Startseite](Home)
 - [Voraussetzungen](Voraussetzungen)
